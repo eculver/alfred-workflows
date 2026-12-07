@@ -9,6 +9,7 @@ versioned and easy to reinstall on a new machine.
 | --- | --- | --- |
 | [Linear Issue](workflows/linear-issue/README.md) | `li` | Look up a Linear issue by ID (`li ENG-123`) or full-text search, with a live preview. Enter opens in the browser, Cmd+Enter opens in Linear.app. Requires a Linear API key. |
 | [GitHub Pull Request](workflows/github-pull-request/README.md) | `gh` | Jump to a pull request: `gh 1234`, `gh 1234 sfc_base_image`, or `gh 1234 eculver/foo`. A bare repo name is qualified with the default repository's owner. Configurable default repository. |
+| [Go Package Search](workflows/go-package-search/README.md) | `go` | Search pkg.go.dev for Go packages and modules. |
 
 ## Installing
 
