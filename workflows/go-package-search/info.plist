@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>bundleid</key>
+	<string>com.eculver.go-package-search</string>
+	<key>connections</key>
+	<dict>
+		<key>7C321AC5-3A29-42BE-994A-F23820B0C82E</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>E51B3FB4-14E1-4817-8BE1-5CBD892776C8</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+	</dict>
+	<key>createdby</key>
+	<string>Evan Culver</string>
+	<key>description</key>
+	<string>Search pkg.go.dev for Go packages (go &lt;query&gt;)</string>
+	<key>disabled</key>
+	<false/>
+	<key>name</key>
+	<string>Go Package Search</string>
+	<key>objects</key>
+	<array>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>argumenttype</key>
+				<integer>0</integer>
+				<key>keyword</key>
+				<string>go</string>
+				<key>subtext</key>
+				<string>Search pkg.go.dev for Go packages and modules</string>
+				<key>text</key>
+				<string>Go Package Search</string>
+				<key>withspace</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.keyword</string>
+			<key>uid</key>
+			<string>7C321AC5-3A29-42BE-994A-F23820B0C82E</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>browser</key>
+				<string></string>
+				<key>spaces</key>
+				<string></string>
+				<key>url</key>
+				<string>https://pkg.go.dev/search?q={query}</string>
+				<key>utf8</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.openurl</string>
+			<key>uid</key>
+			<string>E51B3FB4-14E1-4817-8BE1-5CBD892776C8</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+	</array>
+	<key>readme</key>
+	<string>## Usage
+
+    go &lt;query&gt;
+
+Opens a pkg.go.dev search for the query in your default browser.
+
+## Examples
+
+    go errgroup
+    go golang.org/x/sync
+
+Searching for a full import path usually lands on that package's page, since
+pkg.go.dev redirects an exact match to it.
+</string>
+	<key>uidata</key>
+	<dict>
+		<key>7C321AC5-3A29-42BE-994A-F23820B0C82E</key>
+		<dict>
+			<key>xpos</key>
+			<integer>50</integer>
+			<key>ypos</key>
+			<integer>50</integer>
+		</dict>
+		<key>E51B3FB4-14E1-4817-8BE1-5CBD892776C8</key>
+		<dict>
+			<key>xpos</key>
+			<integer>315</integer>
+			<key>ypos</key>
+			<integer>50</integer>
+		</dict>
+	</dict>
+	<key>variablesdontexport</key>
+	<array/>
+	<key>version</key>
+	<string>1.0.0</string>
+	<key>webaddress</key>
+	<string></string>
+</dict>
+</plist>
